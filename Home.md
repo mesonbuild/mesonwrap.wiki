@@ -1,0 +1,28 @@
+# This is still very much in progress, drive carefully! #
+
+## Overview ##
+
+The wrap provider service is a simple web service that makes it easy to download build definitions for projects. It works in much the same way as Debian: we take the unaltered upstream source package and add a new build system to it as a patch. These build systems are stored as Git repositories on Github. They only contain build files. You may also think of them as an overlay to upstream source.
+
+## Adding new project to the Wrap provider service ##
+
+Each project gets its own repo. It is initialised like this:
+
+    git init
+    git add readme.txt
+    git commit -a -m 'Start of project foobar.'
+    git tag commit_zero -a -m 'A tag that helps get revision ids for branch releases.'
+
+Note that this is the *only* commit that will ever be made to master branch. All other commits are done to branches.
+
+## Adding a new branch to an existing project ##
+
+Create a new branch whose name matches the upstream release number.
+
+    git checkout master
+    git checkout -b 1.0
+    (or from Github web page, remember to branch from master)
+
+### Adding a new release to an existing branch ##
+
+Here is where the magic happens. Whenever a new commit is pushed into Github's project branch, a new wrap is generated with an incremented version number. All the old releases remain unaltered. New commits are always done via Github merge requests and must be reviewed by someone other than the submitter.
