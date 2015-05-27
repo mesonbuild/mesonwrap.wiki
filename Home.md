@@ -23,6 +23,20 @@ Create a new branch whose name matches the upstream release number.
     git checkout -b 1.0
     (or from Github web page, remember to branch from master)
 
-### Adding a new release to an existing branch ##
+## Adding a new release to an existing branch ##
 
 Here is where the magic happens. Whenever a new commit is pushed into Github's project branch, a new wrap is generated with an incremented version number. All the old releases remain unaltered. New commits are always done via Github merge requests and must be reviewed by someone other than the submitter.
+
+Note that your Git repo must *not* contain the subdirectory of the source release. That gets added automatically by the service. You also must *not* commit any source code from the original tarball into the wrap repository.
+
+Usually the steps needed to create the first Wrap commit goes like this.
+
+    tar xzf libfoo_1.0.0.tar.gz
+    git checkout git@github.com:mesonbuild/libfoo.git libfoo-1.0.0
+    cd libfoo-1.0.0
+    git checkout 1.0.0
+    emacs upstream.wrap meson.build
+    git add upstream.wrap meson.build
+    git commit -a -m 'Created wrap files for libfoo-1.0.0.'
+
+Then you can push this repo to Github and file a merge request. Remember to file it against branch 1.0.0 rather than master.
