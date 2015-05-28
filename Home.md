@@ -17,6 +17,8 @@ Note that this is the *only* commit that will ever be made to master branch. All
 
 When pushing this repo to Github, remember to use <tt>--tags</tt>.
 
+Repo names must fully match this regexp: `[a-z0-9._]+`.
+
 ## Adding a new branch to an existing project ##
 
 Create a new branch whose name matches the upstream release number.
@@ -25,6 +27,8 @@ Create a new branch whose name matches the upstream release number.
     git checkout -b 1.0.0
     git push origin 1.0.0
     (or from Github web page, remember to branch from master)
+
+Branch names must fully match this regexp: `[a-z0-9._]+`.
 
 ## Adding a new release to an existing branch ##
 
