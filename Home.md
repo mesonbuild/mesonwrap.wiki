@@ -23,6 +23,7 @@ Create a new branch whose name matches the upstream release number.
 
     git checkout master
     git checkout -b 1.0
+    git push origin 1.0
     (or from Github web page, remember to branch from master)
 
 ## Adding a new release to an existing branch ##
