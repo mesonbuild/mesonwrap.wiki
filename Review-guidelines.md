@@ -2,7 +2,7 @@ In order to get a package in the Wrap database it must be reviewed and accepted 
 
 ## Checklist ##
 
-    [ ] if first branch, master has tagged commit as only commit
+    [ ] if new project, master has tagged commit as only commit
     [ ] if new branch, is it branched from master
     [ ] contains a readme.txt
     [ ] contains an upstream.wrap file
