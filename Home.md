@@ -44,8 +44,9 @@ First you need to fork the repository (remember to use the correct branch) to yo
     emacs upstream.wrap meson.build
     git add upstream.wrap meson.build
     git commit -a -m 'Created wrap files for libfoo-1.0.0.'
+    git push origin 1.0.0
 
-Then you can push this repo to Github and file a merge request. Remember to file it against branch 1.0.0 rather than master.
+Now you can file a merge request. Remember to file it against branch 1.0.0 rather than master.
 
 ## Reviewing wraps ##
 
