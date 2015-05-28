@@ -40,3 +40,7 @@ Usually the steps needed to create the first Wrap commit goes like this.
     git commit -a -m 'Created wrap files for libfoo-1.0.0.'
 
 Then you can push this repo to Github and file a merge request. Remember to file it against branch 1.0.0 rather than master.
+
+## Reviewing wraps ##
+
+See [review guidelines](Review guidelines).
