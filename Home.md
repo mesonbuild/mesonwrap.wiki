@@ -11,7 +11,7 @@ Each project gets its own repo. It is initialised like this:
     git init
     git add readme.txt
     git commit -a -m 'Start of project foobar.'
-    git tag commit_zero -a -m 'A tag that helps get revision ids for branch releases.'
+    git tag commit_zero -a -m 'A tag that helps get revision ids for releases.'
 
 Note that this is the *only* commit that will ever be made to master branch. All other commits are done to branches.
 
