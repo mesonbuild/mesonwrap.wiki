@@ -35,7 +35,7 @@ Note that your Git repo must *not* contain the subdirectory of the source releas
 First you need to fork the repository (remember to use the correct branch) to your own page. Then you can create the first Wrap commit that usually looks something like this.
 
     tar xzf libfoo_1.0.0.tar.gz
-    git checkout git@github.com:yourusername/libfoo.git libfoo-1.0.0
+    git clone git@github.com:yourusername/libfoo.git libfoo-1.0.0
     cd libfoo-1.0.0
     git checkout 1.0.0
     emacs upstream.wrap meson.build
