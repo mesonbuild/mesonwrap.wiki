@@ -40,6 +40,7 @@ First you need to fork the repository (remember to use the correct branch) to yo
     rm -rf tmpdir
     cd libfoo-1.0.0
     git checkout 1.0.0
+    git reset --hard
     emacs upstream.wrap meson.build
     git add upstream.wrap meson.build
     git commit -a -m 'Created wrap files for libfoo-1.0.0.'
