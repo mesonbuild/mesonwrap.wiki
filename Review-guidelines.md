@@ -1,5 +1,7 @@
 In order to get a package in the Wrap database it must be reviewed and accepted by someone with admin rights. Here is a list of items to check in the review. If some item is not met it does not mean that the package is rejected. What should be done will be determined on a case-by-case basis. Similarly meeting all these requirements does not guarantee that the package will get accepted. Use common sense.
 
+## Checklist ##
+
     [ ] if first branch, master has tagged commit as only commit
     [ ] if new branch, is it branched from master
     [ ] contains an upstream.wrap file
