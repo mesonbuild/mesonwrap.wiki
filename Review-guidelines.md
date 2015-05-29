@@ -2,7 +2,7 @@ In order to get a package in the Wrap database it must be reviewed and accepted 
 
 ## Checklist ##
 
-Reviewer: copypaste this to MR discussion box and tick all boxes that appy.
+Reviewer: copypaste this to MR discussion box and tick all boxes that apply.
 
     - [ ] if new project, master has tagged commit as only commit
     - [ ] if new branch, it is branched from master
