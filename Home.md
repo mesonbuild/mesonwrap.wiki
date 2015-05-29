@@ -50,7 +50,7 @@ First you need to fork the repository (remember to use the correct branch) to yo
     git commit -a -m 'Created wrap files for libfoo-1.0.0.'
     git push origin 1.0.0
 
-Now you can file a merge request. Remember to file it against branch 1.0.0 rather than master.
+Now you can file a merge request. Remember to file it against branch 1.0.0 rather than master. Github should do this automatically.
 
 ## Reviewing wraps ##
 
