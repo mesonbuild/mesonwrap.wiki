@@ -4,12 +4,12 @@ In order to get a package in the Wrap database it must be reviewed and accepted 
 
 Reviewer: copypaste this to MR discussion box and tick all boxes that appy.
 
-    [ ] if new project, master has tagged commit as only commit
-    [ ] if new branch, is it branched from master
-    [ ] contains a readme.txt
-    [ ] contains an upstream.wrap file
-    [ ] download link points to authoritative upstream location
-    [ ] wrap repository contains only build system files
-    [ ] merge request is pointed to correct target branch (not master)
-    [ ] wrap works
-    [ ] repo does not have useless top level directory (i.e. libfoobar-1.0.0)
+    - [ ] if new project, master has tagged commit as only commit
+    - [ ] if new branch, is it branched from master
+    - [ ] contains a readme.txt
+    - [ ] contains an upstream.wrap file
+    - [ ] download link points to authoritative upstream location
+    - [ ] wrap repository contains only build system files
+    - [ ] merge request is pointed to correct target branch (not master)
+    - [ ] wrap works
+    - [ ] repo does not have useless top level directory (i.e. libfoobar-1.0.0)
