@@ -5,7 +5,7 @@ In order to get a package in the Wrap database it must be reviewed and accepted 
 Reviewer: copypaste this to MR discussion box and tick all boxes that appy.
 
     - [ ] if new project, master has tagged commit as only commit
-    - [ ] if new branch, is it branched from master
+    - [ ] if new branch, it is branched from master
     - [ ] contains a readme.txt
     - [ ] contains an upstream.wrap file
     - [ ] download link points to authoritative upstream location
