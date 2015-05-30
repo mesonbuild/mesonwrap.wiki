@@ -12,10 +12,11 @@ Each project gets its own repo. It is initialised like this:
     git add readme.txt
     git commit -a -m 'Start of project foobar.'
     git tag commit_zero -a -m 'A tag that helps get revision ids for releases.'
+    git remote add origin <repo url>
+    git push -u origin master
+    git push --tags
 
 Note that this is the *only* commit that will ever be made to master branch. All other commits are done to branches.
-
-When pushing this repo to Github, remember to use <tt>--tags</tt>.
 
 Repo names must fully match this regexp: `[a-z0-9._]+`.
 
