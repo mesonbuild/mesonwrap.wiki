@@ -37,7 +37,7 @@ Here is where the magic happens. Whenever a new commit is pushed into Github's p
 
 Note that your Git repo must *not* contain the subdirectory of the source release. That gets added automatically by the service. You also must *not* commit any source code from the original tarball into the wrap repository.
 
-First you need to fork the repository (remember to use the correct branch) to your own page. Then you can create the first Wrap commit that usually looks something like this.
+First you need to fork the repository to your own page. Then you can create the first Wrap commit that usually looks something like this.
 
     tar xzf libfoo_1.0.0.tar.gz
     git clone -b 1.0.0 git@github.com:yourusername/libfoo.git tmpdir
@@ -53,6 +53,6 @@ First you need to fork the repository (remember to use the correct branch) to yo
 
 Now you can file a merge request. Remember to file it against branch 1.0.0 rather than master. Github should do this automatically.
 
-## Reviewing wraps ##
+## Reviewing wraps 
 
 See [review guidelines](Review guidelines).
