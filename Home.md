@@ -20,7 +20,7 @@ Note that this is the *only* commit that will ever be made to master branch. All
 
 Repo names must fully match this regexp: `[a-z0-9._]+`.
 
-Then create a [web hook](Adding webhook) so the wrap database can create packages.
+Then create a [web hook](Adding webhook) so the wrap database can create packages automatically.
 
 ## Adding a new branch to an existing project ##
 
